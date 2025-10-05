@@ -6,25 +6,6 @@ This project is about implementing and testing the Selection Sort algorithm in J
 It includes the main algorithm, unit tests, a performance tracker, and a benchmark runner to measure how the algorithm performs on different input sizes.
 The goal is to show how the theoretical time complexity of Selection Sort matches real performance data.
 
-Project Structure
-
-src/
-├── main/java/
-│   ├── algorithms/
-│   │   └── SelectionSort.java
-│   ├── metrics/
-│   │   └── PerformanceTracker.java
-│   └── cli/
-│       └── BenchmarkRunner.java
-├── test/java/
-│   └── algorithms/
-│       └── SelectionSortTest.java
-docs/
-├── analysis-report.pdf
-└── performance-plots/
-└── selectionsort_performance.png
-pom.xml
-README.md
 
 
 Algorithm Description
@@ -88,8 +69,3 @@ mvn exec:java -Dexec.mainClass="cli.BenchmarkRunner"
 Results will appear in:
 • selectionsort_results.csv
 • docs/performance-plots/selectionsort_performance.png
-
-Author
-
-Pair 1 – Student B (Tomi)
-Implementation, testing, and performance analysis of Selection Sort.
